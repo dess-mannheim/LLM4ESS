@@ -21,7 +21,7 @@ This is a project-based course. Be creative in thinking of a project, but here a
 |   10   |   Project Discussion     |          |  Midway Project Presentations        |
 |   11   |   [Machine Behavior](https://github.com/dess-mannheim/LLM4ESS/blob/main/Lectures/10_IS%20617%20LLMs4ESS%20AI%20Psychometrics.pdf)     |  1. [Machine behaviour](https://www.nature.com/articles/s41586-019-1138-y)<br>2. [AI Psychometrics: Assessing the Psychological Profiles of Large Language Models Through Psychometric Inventories](https://journals.sagepub.com/doi/10.1177/17456916231214460)|     [AI Psychometrics](Exercises/Exercise_10_AI_Psychometrics/)     |
 |   12   |    [Ethical Impacts](https://github.com/dess-mannheim/LLM4ESS/blob/main/Lectures/11_IS%20617%20LLMs4ESS%20Ethical%20Impact.pdf)     |  [On the Dangers of Stochastic Parrots: Can Language Models Be Too Big?](https://dl.acm.org/doi/10.1145/3442188.3445922)        |     [Ethical Impacts](Exercises/Exercise_11_Ethical_Impacts/)     |
-|   13   |    AI Safety and Auditing     |    1. [What is ‘AI psychosis’ and how can ChatGPT affect your mental health?](https://www.washingtonpost.com/health/2025/08/19/ai-psychosis-chatgpt-explained-mental-health/)<br>2. [The PRISM alignment project](https://hannahkirk.github.io/prism-alignment/)|     AI Safety     |
+|   13   |    AI Safety and Auditing     |    1. [What is ‘AI psychosis’ and how can ChatGPT affect your mental health?](https://www.washingtonpost.com/health/2025/08/19/ai-psychosis-chatgpt-explained-mental-health/)<br>2. [The PRISM alignment project](https://hannahkirk.github.io/prism-alignment/)|     [AI Safety](Exercises/Exercise_12_AI_Safety/)     |
 |   14   |   Summary and Project Discussions      |          |   Final Presentations       |
 
 ## Credits
